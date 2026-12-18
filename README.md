@@ -1,4 +1,4 @@
-# Talking Head Take Editor
+# Talking Head Take Editor by Hanzla
 
 Turn repeated phone takes into one coherent talking-head edit using a transcript and a take log.
 
